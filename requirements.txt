@@ -1,0 +1,7 @@
+streamlit>=1.68.0
+google-genai>=3.7.0
+python-dotenv>=1.2.0
+tiktoken>=0.14.0
+tokenizers>=0.23.0
+sentencepiece>=0.2.0
+pytest>=9.2.0
